@@ -1,0 +1,131 @@
+/* ===== Corpo ===== */
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    transition: all 0.3s ease;
+}
+
+/* ===== Header ===== */
+.nav-img {
+    width: 100px;
+}
+
+.nav-link {
+    color: #fff;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #0d6efd;
+}
+
+/* ===== Acessibilidade ===== */
+.menu-acessibilidade {
+    position: relative;
+}
+
+.opcoes-acessibilidade {
+    position: absolute;
+    top: 40px;
+    right: 0;
+    display: flex;
+    gap: 0.5rem;
+    visibility: visible;
+}
+
+.opcoes-acessibilidade.apresenta-lista {
+    display: flex;
+}
+
+.contraste-alto {
+    background-color: #fff;
+    color: #000;
+}
+
+.contraste-alto a {
+    color: #0d6efd;
+}
+
+/* ===== Início ===== */
+.inicio-fundo {
+    background: linear-gradient(135deg, #1a1a1a, #333);
+    padding: 2rem;
+    border-radius: 15px;
+    flex-wrap: wrap;
+}
+
+.esquerda-conteudo h1 {
+    margin-bottom: 1rem;
+}
+
+.botao-inicio {
+    margin-top: 1rem;
+}
+
+/* ===== Seção Illit ===== */
+.secao-Illit {
+    padding: 2rem 0;
+}
+
+.secao-Illit img {
+    max-width: 200px;
+    margin-bottom: 1rem;
+}
+
+/* ===== Galeria ===== */
+.fundo-galeria {
+    background-color: #111;
+    padding: 2rem;
+    border-radius: 15px;
+}
+
+.fundo-galeria img {
+    margin-bottom: 0.5rem;
+}
+
+/* ===== Contato ===== */
+.formulario {
+    background-color: #222;
+    padding: 2rem;
+}
+
+.form-control {
+    background-color: #333;
+    color: #fff;
+    border: none;
+}
+
+.form-control::placeholder {
+    color: #ccc;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #111;
+}
+
+/* ===== Imagens ===== */
+img {
+    max-width: 100%;
+}
+
+/* ===== Responsividade ===== */
+@media(max-width: 768px){
+    .inicio-fundo {
+        flex-direction: column;
+        text-align: center;
+    }
+}
